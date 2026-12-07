@@ -1,0 +1,6 @@
+{
+  "name": "SciCalc",
+  "description": "A light-themed scientific calculator with circular tactile buttons, expression history, and degree/radian trigonometry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SciCalc</string>
+    <string name="angle_mode_deg">DEG</string>
+    <string name="angle_mode_rad">RAD</string>
+    <string name="history_title">History</string>
+    <string name="history_empty">No calculations yet</string>
+    <string name="history_empty_hint">Tap = to save results here</string>
+    <string name="clear_history">Clear history</string>
+    <string name="scientific_panel_toggle">Toggle scientific functions</string>
+    <string name="history_toggle">Toggle history</string>
+    <string name="backspace_desc">Delete last character</string>
+    <string name="copy_result_desc">Copy result</string>
+    <string name="copied_toast">Copied to clipboard</string>
+    <string name="error_syntax">Syntax error</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_domain">Domain error</string>
+    <string name="error_overflow">Value out of range</string>
+</resources>
